@@ -1,0 +1,6 @@
+{
+  "name": "Fuga: Shrine of Ash",
+  "description": "A 3D anime explosion sorcery arena game featuring Fuga divine furnace pillars, real-time Domain Expansion reality overrides, impact frames, and cel-shaded sakuga VFX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
